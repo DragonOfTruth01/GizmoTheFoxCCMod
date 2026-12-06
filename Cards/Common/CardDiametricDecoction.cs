@@ -25,7 +25,9 @@ internal sealed class CardDiametricDecoction : Card, IGizmoTheFoxCCModCard
     {
         CardData data = new CardData()
         {
-            art = ModEntry.Instance.GizmoTheFoxCCMod_Character_DefaultCardBG.Sprite,
+            art = upgrade == Upgrade.None ? (flipped ? ModEntry.Instance.GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom.Sprite : ModEntry.Instance.GizmoTheFoxCCMod_CardDiametricDecoctionBGTop.Sprite)
+                                          : (upgrade == Upgrade.B ? ModEntry.Instance.GizmoTheFoxCCMod_CardDiametricDecoctionBG.Sprite
+                                                                  : (flipped ? ModEntry.Instance.GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit.Sprite : ModEntry.Instance.GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit.Sprite)),
             cost = upgrade == Upgrade.B ? 0 : 1,
             exhaust = upgrade == Upgrade.B,
             recycle = upgrade != Upgrade.B,
@@ -52,6 +54,7 @@ internal sealed class CardDiametricDecoction : Card, IGizmoTheFoxCCModCard
                         elementBitfieldModifier = AttunementManager.WindBitMask,
                         disabled = flipped
                     },
+                    new ADummyAction(),
                     new AAttune()
                     {
                         elementBitfieldModifier = AttunementManager.FireBitMask,

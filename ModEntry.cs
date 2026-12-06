@@ -40,6 +40,11 @@ public sealed class ModEntry : SimpleMod
     internal ISpriteEntry GizmoTheFoxCCMod_CardPrestidigitationBGTopCondensed { get; }
     internal ISpriteEntry GizmoTheFoxCCMod_CardPrestidigitationBGBottomCondensed { get; }
     internal ISpriteEntry GizmoTheFoxCCMod_CardCreateManaBladesBG { get; }
+    internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBG { get; }
+    internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGTop { get; }
+    internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom { get; }
+    internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit { get; }
+    internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit { get; }
 
     // Starter Artifacts
     internal ISpriteEntry GizmoTheFoxCCMod_ArtifactResiduumPouch { get; }
@@ -315,6 +320,11 @@ public sealed class ModEntry : SimpleMod
         GizmoTheFoxCCMod_CardPrestidigitationBGTopCondensed = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardPrestidigitationBGTopCondensed.png"));
         GizmoTheFoxCCMod_CardPrestidigitationBGBottomCondensed = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardPrestidigitationBGBottomCondensed.png"));
         GizmoTheFoxCCMod_CardCreateManaBladesBG = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardCreateManaBladesBG.png"));
+        GizmoTheFoxCCMod_CardDiametricDecoctionBG = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBG.png"));
+        GizmoTheFoxCCMod_CardDiametricDecoctionBGTop = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGTop.png"));
+        GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom.png"));
+        GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit.png"));
+        GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit.png"));
 
         // Starter Artifacts
         GizmoTheFoxCCMod_ArtifactResiduumPouch = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/artifact/starter/residuumPouch.png"));
