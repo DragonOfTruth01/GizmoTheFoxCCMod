@@ -46,6 +46,9 @@ public sealed class ModEntry : SimpleMod
     internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit { get; }
     internal ISpriteEntry GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit { get; }
 
+    // Potion Cards
+    internal ISpriteEntry GizmoTheFoxCCMod_CardSpaceGradeSealantBG { get; }
+
     // Starter Artifacts
     internal ISpriteEntry GizmoTheFoxCCMod_ArtifactResiduumPouch { get; }
     internal ISpriteEntry GizmoTheFoxCCMod_ArtifactResiduumPouchDisabled { get; }
@@ -325,6 +328,9 @@ public sealed class ModEntry : SimpleMod
         GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGBottom.png"));
         GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGTopSplit.png"));
         GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/common/GizmoTheFoxCCMod_CardDiametricDecoctionBGBottomSplit.png"));
+
+        // Potion Cards
+        GizmoTheFoxCCMod_CardSpaceGradeSealantBG = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/character/CardBGs/potion/GizmoTheFoxCCMod_CardSpaceGradeSealantBG.png"));
 
         // Starter Artifacts
         GizmoTheFoxCCMod_ArtifactResiduumPouch = helper.Content.Sprites.RegisterSprite(package.PackageRoot.GetRelativeFile("assets/artifact/starter/residuumPouch.png"));

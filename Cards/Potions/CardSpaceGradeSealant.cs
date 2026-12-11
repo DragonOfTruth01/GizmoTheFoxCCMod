@@ -24,7 +24,7 @@ internal sealed class CardSpaceGradeSealant : Card, IGizmoTheFoxCCModCard
     {
         CardData data = new CardData()
         {
-            art = ModEntry.Instance.GizmoTheFoxCCMod_Character_DefaultCardBG.Sprite,
+            art = ModEntry.Instance.GizmoTheFoxCCMod_CardSpaceGradeSealantBG.Sprite,
             cost = 0,
             exhaust = true,
             temporary = true,
