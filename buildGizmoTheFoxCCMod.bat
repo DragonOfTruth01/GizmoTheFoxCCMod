@@ -12,8 +12,7 @@
 :: If there is no build configuration provided, default to debug
 if not "%~1"=="" (
     set buildConfig=Debug
-)
-else (
+) else (
     set buildConfig=%~1
 )
 
